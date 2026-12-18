@@ -27,7 +27,7 @@ classifiers = [
 ]
 dependencies = [
   "pydantic>=2.12,<3",
-  "typesafe-sdk==0.7.1",
+  "typesafe-sdk==0.7.6",
 ]
 
 [project.optional-dependencies]
@@ -36,7 +36,7 @@ langchain = [
   "langgraph==1.2.12",
 ]
 pydantic-ai = [
-  "pydantic-ai-slim[typesafe]==2.47.0",
+  "pydantic-ai-slim[typesafe]==2.81.0",
 ]
 
 [project.urls]
